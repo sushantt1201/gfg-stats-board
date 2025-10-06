@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GfG User Stats</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="main">GeeksforGeeks User Stats</h1>
+
+        <!-- Input Section -->
+        <div class="usercontainer card">
+            <p>Enter your GfG username:</p>
+            <div class="userinputcon">
+                <input type="text" placeholder="Enter your username" id="userinput">
+                <button id="search-button">Search</button>
+            </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="statcontainer card">
+            <div class="progress">
+                <div class="progressitem circle" id="easy-circle">
+                    <span id="easy-label">0/0</span>
+                </div>
+                <div class="progressitem circle" id="medium-circle">
+                    <span id="medium-label">0/0</span>
+                </div>
+                <div class="progressitem circle" id="hard-circle">
+                    <span id="hard-label">0/0</span>
+                </div>
+            </div>
+
+            <div class="circle-labels">
+                <span>Easy</span>
+                <span>Medium</span>
+                <span>Hard</span>
+            </div>
+
+            <!-- Percentages displayed separately -->
+            <div class="percentages">
+                <span id="easy-percent">Easy: 0%</span>
+                <span id="medium-percent">Medium: 0%</span>
+                <span id="hard-percent">Hard: 0%</span>
+            </div>
+
+            <div class="college-rank" id="college-rank">
+                College Rank: N/A
+            </div>
+
+            <!-- Combined Progress Bar -->
+            <div class="combined-progress-container">
+                <div class="combined-progress-bar" id="combined-progress"></div>
+            </div>
+            <div class="combined-percent" id="combined-percent"><p>Total progress</p>0%</div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
